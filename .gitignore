@@ -1,0 +1,26 @@
+# 환경 변수 및 키/비밀번호 파일
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets.*
+*secret*
+*credential*
+*.crt
+
+# 운영체제 및 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 로그 및 의존성
+*.log
+node_modules/
+dist/
+build/
